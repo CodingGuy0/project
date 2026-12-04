@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "type": "book",
+      "id": "BK-101",
+      "title": "ვეფხისტყაოსანი",
+      "author": "შოთა რუსთაველი",
+      "year": 1712,
+      "status": "available",
+      "isbn": "978-9941-15-101-1",
+      "pages": 340
+    },
+    {
+      "type": "book",
+      "id": "BK-102",
+      "title": "დათა თუთაშხია",
+      "author": "ჭაბუა ამირეჯიბი",
+      "year": 1975,
+      "status": "borrowed",
+      "isbn": "978-9941-23-204-8",
+      "pages": 720
+    },
+    {
+      "type": "magazine",
+      "id": "MG-201",
+      "title": "National Geographic საქართველო",
+      "author": "NatGeo რედაქცია",
+      "year": 2024,
+      "status": "borrowed",
+      "issueNumber": 142,
+      "month": "ოქტომბერი"
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-01",
+      "name": "გიორგი ბერიძე",
+      "email": "giorgi.b@example.ge",
+      "role": "member"
+    },
+    {
+      "id": "USR-02",
+      "name": "ნინო კაპანაძე",
+      "email": "nino.k@example.ge",
+      "role": "librarian"
+    }
+  ],
+  "loans": [
+    {
+      "id": "LN-133409",
+      "itemId": "MG-201",
+      "userId": "USR-02",
+      "borrowDate": "2026-12-02T18:28:53.409Z",
+      "dueDate": "2026-12-05T18:28:53.409Z",
+      "returnDate": null
+    },
+    {
+      "id": "LN-5001",
+      "itemId": "BK-102",
+      "userId": "USR-01",
+      "borrowDate": "2026-11-15T18:26:45.421Z",
+      "dueDate": "2026-11-29T18:26:45.421Z",
+      "returnDate": null
+    }
+  ]
+}
